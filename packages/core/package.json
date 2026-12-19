@@ -22,7 +22,7 @@
     "@authoryx/sdk": "0.1.0"
   },
   "optionalDependencies": {
-    "@napi-rs/keyring": "^2.1.2"
+    "@napi-rs/keyring": "^2.1.3"
   },
   "engines": { "node": ">=20" },
   "repository": { "type": "git", "url": "git+https://github.com/AutumLabs/Authoryx.git", "directory": "packages/core" },
